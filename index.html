@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>K Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>K Studio</h1>
+    <button id="searchBtn">🔍</button>
+  </header>
+
+  <main id="feed">
+    <div id="empty">
+      <h2>Willkommen bei K Studio</h2>
+      <p>Lade dein erstes Video hoch!</p>
+    </div>
+  </main>
+
+  <nav>
+    <button id="homeBtn">🏠 Home</button>
+    <button id="uploadBtn">➕ Upload</button>
+    <button id="profileBtn">👤 Profil</button>
+  </nav>
+
+  <input type="file" id="fileInput"
+         accept="video/*" hidden>
+
+  <section id="panel" hidden>
+    <button id="closePanel">✕</button>
+    <div id="panelContent"></div>
+  </section>
+
+ 
+  <section id="auth" class="auth-screen">
+  <div class="auth-box">
+    <h1>K Studio</h1>
+    <p>Willkommen bei K Studio</p>
+
+    <div class="auth-tabs">
+      <button id="loginTab">Login</button>
+      <button id="registerTab">Registrieren</button>
+    </div>
+
+    <form id="authForm">
+      <input id="username" placeholder="Benutzername" hidden>
+
+      <input id="email" type="email"
+             placeholder="E-Mail" required>
+
+      <input id="password" type="password"
+             placeholder="Passwort" minlength="8" required>
+
+      <label>
+        <input type="checkbox" id="showPassword">
+        Passwort anzeigen
+      </label>
+
+      <button type="submit" id="submitAuth">
+        Einloggen
+      </button>
+
+      <p id="authMessage"></p>
+    </form>
+  </div>
+</section>
+  <script src="script.js"></script>
+
+</body>
+</html>
