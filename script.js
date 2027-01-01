@@ -1,4 +1,10 @@
+const SUPABASE_URL = "DEINE_PROJECT_URL";
+const SUPABASE_KEY = "DEIN_PUBLISHABLE_KEY";
 
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 
 
 
